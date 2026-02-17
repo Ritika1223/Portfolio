@@ -1,0 +1,203 @@
+{
+  "site": {
+    "name": "Portfolio",
+    "footerText": "Full Stack Developer Portfolio",
+    "navLinks": [
+      { "id": "hero", "label": "Home" },
+      { "id": "about", "label": "About" },
+      { "id": "skills", "label": "Skills" },
+      { "id": "projects", "label": "Projects" },
+      { "id": "experience", "label": "Experience" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "sectionTitles": {
+      "about": "About Me",
+      "skills": "Skills",
+      "projects": "Projects",
+      "experience": "Experience",
+      "contact": "Get In Touch"
+    }
+  },
+  "hero": {
+    "name": "Ritika Chaudhary",
+    "title": "MERN Full Stack Developer | 2+ Years Experience",
+    "greeting": "Hello, I'm",
+    "bio": "I am a performance-driven MERN Full Stack Developer with 2+ years of experience building scalable, production-ready web applications that combine clean architecture, modern UI design, and secure backend systems.",
+    "avatar": "/assets/me.jpeg",
+    "resumeUrl": "/assets/RitikaResume.pdf",
+    "cta": {
+      "projects": "View Projects",
+      "resume": "Download Resume",
+      "contact": "Contact Me"
+    },
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/Ritika1223", "icon": "github" },
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/ritika-chaudhary-523744272/", "icon": "linkedin" },
+      { "name": "Email", "url": "mailto:ritichaudhary112@gmail.com", "icon": "email" }
+    ]
+  },
+  "about": {
+    "intro": "I am a performance-driven MERN Full Stack Developer with 2+ years of experience building scalable, production-ready web applications that combine clean architecture, modern UI design, and secure backend systems.\n\nI don't just build applications — I engineer complete digital solutions.\n\nWith strong expertise in MongoDB, Express.js, React.js, and Node.js, I specialize in creating high-performing systems with seamless frontend experiences and optimized backend logic. My development approach focuses on scalability, maintainability, and delivering real business value.",
+    "experienceLabel": "2+ Years of Experience",
+    "yearsExperience": 2,
+    "highlightsTitle": "What Sets Me Apart",
+    "highlights": [
+      "Architecting full-stack applications from scratch",
+      "Designing clean, responsive, and modern user interfaces",
+      "Building secure authentication & role-based systems",
+      "Creating scalable REST APIs with optimized database design",
+      "Deploying production-ready applications on cloud platforms",
+      "Writing clean, reusable, and maintainable code"
+    ],
+    "technicalTitle": "Technical Excellence",
+    "technicalExcellence": {
+      "Frontend Mastery": [
+        "Advanced React.js development",
+        "Component-based architecture",
+        "Tailwind CSS & modern UI systems",
+        "Performance optimization",
+        "Smooth animations & professional dashboard design"
+      ],
+      "Backend Engineering": [
+        "Node.js & Express.js",
+        "RESTful API architecture",
+        "Authentication & Authorization systems",
+        "OTP verification flows",
+        "Middleware & secure routing",
+        "Clean MVC structure"
+      ],
+      "Database & Deployment": [
+        "MongoDB schema design & indexing",
+        "Data modeling & validation",
+        "Cloud deployment (Vercel, Render)",
+        "Environment & production configuration"
+      ]
+    },
+    "skillBars": [
+      { "label": "React.js / Frontend", "percent": 92 },
+      { "label": "Node.js / Express", "percent": 90 },
+      { "label": "MongoDB / Data Design", "percent": 88 },
+      { "label": "REST APIs / Auth", "percent": 91 },
+      { "label": "Tailwind CSS / UI", "percent": 89 }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Skills",
+    "categories": [
+      { "key": "frontend", "label": "Frontend" },
+      { "key": "backend", "label": "Backend" },
+      { "key": "database", "label": "Database" },
+      { "key": "tools", "label": "Tools" }
+    ],
+    "frontend": ["React.js", "Next.js", "Tailwind CSS", "JavaScript", "HTML5", "CSS3"],
+    "backend": ["Node.js", "Express.js", "REST APIs"],
+    "database": ["MongoDB", "MySQL"],
+    "tools": ["Git", "GitHub", "Postman", "Vercel", "Render"]
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "liveLabel": "Live Demo →",
+    "githubLabel": "GitHub",
+    "seeAllLabel": "See all projects",
+    "showLessLabel": "Show less",
+    "featuredTitles": ["AntBus.in", "ANT Tour And Travel App", "Fitness Plan Generator"],
+    "items": [
+      {
+        "title": "AntBus.in",
+        "description": "Bus booking and transport services website. Built with modern web technologies for a smooth user experience.",
+        "image": "https://pageshot.site/v1/screenshot?url=https://antbus.in",
+        "liveUrl": "https://antbus.in",
+        "githubUrl": "",
+        "tech": ["React", "Node.js", "MongoDB", "Tailwind CSS"]
+      },
+      {
+        "title": "Fitness Plan Generator",
+        "description": "Generate personalized fitness plans and track your workout goals. Built with React and modern UI.",
+        "image": "https://pageshot.site/v1/screenshot?url=https://fitness-app-eight-chi.vercel.app/",
+        "liveUrl": "https://fitness-app-eight-chi.vercel.app/",
+        "githubUrl": "",
+        "tech": ["React", "Vercel"]
+      },
+      {
+        "title": "Calendar App",
+        "description": "React-based calendar application for scheduling and planning. Clean and responsive interface.",
+        "image": "https://pageshot.site/v1/screenshot?url=https://calender-nine-mu.vercel.app/",
+        "liveUrl": "https://calender-nine-mu.vercel.app/",
+        "githubUrl": "",
+        "tech": ["React", "Vercel"]
+      },
+      {
+        "title": "ANT Tour And Travel App",
+        "description": "Tour and travel booking application. Plan trips and explore destinations with an easy-to-use interface.",
+        "image": "https://pageshot.site/v1/screenshot?url=https://tour-and-travel-app-tau.vercel.app/",
+        "liveUrl": "https://tour-and-travel-app-tau.vercel.app/",
+        "githubUrl": "",
+        "tech": ["React", "Vercel"]
+      }
+    ]
+  },
+  "experience": {
+    "sectionTitle": "Experience",
+    "items": [
+      {
+        "company": "ANT Soft Solution Pvt. Ltd.",
+        "role": "Full Stack Developer",
+        "duration": "May 2025 – Present",
+        "location": "Noida, India",
+        "responsibilities": [
+          "Developed and maintained real-world web applications, including bus booking and transport platforms (e.g. AntBus.in) end to end.",
+          "Built frontend using React.js and Tailwind CSS for responsive, accessible, and modern UI/UX across devices.",
+          "Designed backend services with Node.js and MongoDB for scalable, secure data operations and business logic.",
+          "Implemented core features: booking flows, real-time tracking, user authentication, and domain/subdomain handling.",
+          "Integrated REST APIs for seamless communication between frontend, backend, and third-party services.",
+          "Collaborated in an agile setup to deliver production-ready features and continuous improvements."
+        ]
+      },
+      {
+        "company": "Centre for Development of Advanced Computing (CDAC)",
+        "role": "Java Developer Trainee",
+        "duration": "Mar 2024 – Mar 2025",
+        "location": "Delhi, India",
+        "responsibilities": [
+          "Developed MVC-based enterprise applications using Java, Spring Boot, PostgreSQL, and Thymeleaf.",
+          "Created RESTful APIs and integrated business logic for multiple internal tools and modules.",
+          "Built admin dashboards with Bootstrap for real-time analytics, reporting, and tracking.",
+          "Contributed to database design, ER modeling, query optimization, and backend performance tuning.",
+          "Followed best practices for code quality, version control, and documentation in a team environment."
+        ]
+      },
+      {
+        "company": "Palle Technologies",
+        "role": "Java Developer Intern",
+        "duration": "Nov 2023 – Jan 2024",
+        "location": "Bangalore, India",
+        "responsibilities": [
+          "Gained hands-on experience in Java development and object-oriented design in a product-based environment.",
+          "Assisted in building and testing Java applications and fixing bugs under senior developer guidance.",
+          "Participated in code reviews and learned industry-standard development and deployment practices.",
+          "Contributed to documentation and unit tests to improve maintainability and reliability of modules.",
+          "Worked with version control (Git) and collaborative workflows in an agile team setup."
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get In Touch",
+    "subheading": "Have a project in mind or want to collaborate? Send me a message. I'll get back to you at ritichaudhary112@gmail.com.",
+    "successMessage": "Thank you! I've received your message and will get back to you soon at your email.",
+    "formLabels": {
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "messageLabel": "Message",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "messagePlaceholder": "Your message...",
+      "submitLabel": "Send Message"
+    },
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/Ritika1223", "icon": "github" },
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/ritika-chaudhary-523744272/", "icon": "linkedin" },
+      { "name": "Email", "url": "ritichaudhary112@gmail.com", "icon": "email" }
+    ]
+  }
+}
